@@ -1,43 +1,111 @@
-<h1 align="center">Hi 👋, I'm Mahesh Karande</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!--
+  Mahesh Karande | GitHub Profile README
+  Repository name must match your GitHub username: Mahesh-Karande
+-->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahesh-karande&label=Profile%20views&color=0e75b6&style=flat" alt="mahesh-karande" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mahesh-karande" alt="mahesh-karande" /></a> </p>
+# Hi there, I'm Mahesh Karande 👋
 
-<p align="left"> <a href="https://twitter.com/maheshkarande09" target="blank"><img src="https://img.shields.io/twitter/follow/maheshkarande09?logo=twitter&style=for-the-badge" alt="maheshkarande09" /></a> </p>
+### AWS Cloud & DevOps Engineer
 
-- 🔭 I’m currently working on **HisanLabs Pvt. Ltd. DevOps Engineer**
+**Building Skills · Automating Infrastructure · Deploying with Confidence**
 
-- 🌱 I’m currently learning **Pytho, Shell Scripting**
+[![Open to Opportunities](https://img.shields.io/badge/OPEN_TO_IT_OPPORTUNITIES-00C853?style=for-the-badge&logo=handshake&logoColor=white)](https://github.com/Mahesh-Karande)
 
-- 📝 I regularly write articles on [https://www.youtube.com/@mahesh_karande/featured](https://www.youtube.com/@mahesh_karande/featured)
+[![GitHub](https://img.shields.io/badge/GitHub-Mahesh--Karande-181717?style=flat&logo=github)](https://github.com/Mahesh-Karande)
+[![YouTube](https://img.shields.io/badge/YouTube-@mahesh__karande-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@mahesh_karande)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:maheshpkarande1@gmail.com)
 
-- 💬 Ask me about **Github, AWS All Services, Kubernetes, Dokcer**
+</div>
 
-- 📫 How to reach me **maheshpkarande1@gmail.com**
+---
 
-- 📄 Know about my experiences [https://www.canva.com/design/DAGbPiYCyas/AOMKrBugaORYKNnJMizIrA/edit?ui=eyJEIjp7IlAiOnsiQiI6ZmFsc2V9fX0](https://www.canva.com/design/DAGbPiYCyas/AOMKrBugaORYKNnJMizIrA/edit?ui=eyJEIjp7IlAiOnsiQiI6ZmFsc2V9fX0)
+## 🚀 About Me
 
-- ⚡ Fun fact **I think I am Funny**
+- 👨‍💻 DevOps Engineer at **HisanLabs Pvt. Ltd.**
+- ☁️ Interested in building, automating, and managing cloud infrastructure on **AWS**.
+- 🐳 Exploring containerization and orchestration with **Docker & Kubernetes**.
+- 🔧 Learning and practicing **Python, Shell Scripting, and DevOps automation**.
+- 🧠 Practicing **Data Structures & Algorithms** while building development and infrastructure projects.
+- 🎯 Focused on continuous learning, hands-on projects, and reliable deployments.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/maheshkarande09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="maheshkarande09" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/maheshkarande0143@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maheshkarande0143@gmail.com" height="30" width="40" /></a>
-<a href="https://fb.com/mahesh karande" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mahesh karande" height="30" width="40" /></a>
-<a href="https://instagram.com/tech_maheshh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tech_maheshh" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/tech_mahesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="tech_mahesh" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## 🧰 Tech Stack & Tools
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/theblackdiamond.info"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="theblackdiamond.info" /></a></p><br><br>
+### ☁️ Cloud
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahesh-karande&show_icons=true&locale=en&layout=compact" alt="mahesh-karande" /></p>
+### ⚙️ DevOps & Infrastructure
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mahesh-karande&show_icons=true&locale=en" alt="mahesh-karande" /></p>
+### 💻 Programming & Version Control
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mahesh-karande&" alt="mahesh-karande" /></p>
+---
+
+## 📌 Featured Projects
+
+Here are a few projects from my GitHub profile:
+
+| Project | Description |
+|---|---|
+| [CBZ Three-Tier Infrastructure](https://github.com/Mahesh-Karande/cbz-three-tier-infra) | Infrastructure project |
+| [EC2 Instances List](https://github.com/Mahesh-Karande/ec2-instances-list) | AWS EC2 instance listing project |
+| [Online Bookstore](https://github.com/Mahesh-Karande/onlinebookstore) | Development project |
+| [CBZ Frontend](https://github.com/Mahesh-Karande/cbz-frontend) | Frontend development project |
+
+> Explore my repositories for more hands-on learning and project work.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![Mahesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahesh-Karande&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahesh-Karande&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Mahesh-Karande&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![Mahesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mahesh-Karande&theme=tokyo-night&hide_border=true)](https://github.com/Mahesh-Karande)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Mahesh-Karande&label=PROFILE%20VIEWS&color=blueviolet&style=flat)
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+- **GitHub:** [Mahesh-Karande](https://github.com/Mahesh-Karande)
+- **YouTube:** [@mahesh_karande](https://www.youtube.com/@mahesh_karande)
+- **Email:** [maheshpkarande1@gmail.com](mailto:maheshpkarande1@gmail.com)
+
+---
+
+<div align="center">
+
+### 💡 "Keep Learning. Keep Building. Keep Automating."
+
+⭐ If you find my work useful, feel free to explore my repositories and connect!
+
+</div>
